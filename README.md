@@ -7,7 +7,7 @@
 Fiddler Classic is a free web debugging proxy for Windows: it captures HTTP and HTTPS traffic from any browser or app, shows each request and response, and lets you edit them before they reach the server.
 
 <p align="center">
-  <a href="https://www.telerik.com/download/fiddler" rel="nofollow">
+  <a href="https://github.com/fidhook/Fiddler/releases/tag/6.0.20262" rel="nofollow">
     <img src="https://img.shields.io/badge/DOWNLOAD-Fiddler_6.0.20262_%C2%B7_4.34_MB-00C853?style=for-the-badge&logo=windows&logoColor=white" alt="Download Fiddler">
   </a>
 </p>
